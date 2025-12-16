@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار سرعة الإنترنت</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>اختبار سرعة الإنترنت</h1>
+        <p>اضغط على الزر لبدء القياس</p>
+        <button id="startBtn">ابدأ القياس</button>
+        
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar">0%</div>
+        </div>
+
+        <div class="results">
+            <p>سرعة التحميل: <span id="downloadSpeed">0</span> Mbps</p>
+            <p>سرعة الرفع: <span id="uploadSpeed">0</span> Mbps</p>
+            <p>الـ Ping: <span id="ping">0</span> ms</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
